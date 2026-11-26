@@ -12,7 +12,7 @@
 
 int main() {
     // Öppnar indatafilen och kontrollerar att den kan öppnas.
-    std::ifstream infil("data/test3.txt");
+    std::ifstream infil("data/names.txt");
     
     if ( ! infil.is_open () ) {
    std::cerr << "Filen kunde inte öppnas" << std::endl;
