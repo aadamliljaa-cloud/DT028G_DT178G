@@ -1,6 +1,6 @@
 // Skrivet av: Adam Lilja
-// Skapat datum: 2026-11-20
-// Senast ändrat: 2026-11-26
+// Skapat datum: 2026-11-24
+// Senast ändrat: 2026-12-01
 // Kurs: Datateknik GR (A), Introduktion till programmering
 // Handledare: Nayeb Maleki och Mikael Hasselmalm
 // Beskrivning: Ett program som läser in namn, personnummer och adress från en textfil.
@@ -43,6 +43,8 @@ while (std::getline(infil, namn)) {
     utfil << efternamn << ", " << fornamn;
     // Omvandlar näst sista siffran till ett heltal och använder modulo för att avgöra kön.
     int siffra = personnummer [8] - '0';
+
+
     if (siffra % 2 == 0) {
         utfil << " [K]";
     }
