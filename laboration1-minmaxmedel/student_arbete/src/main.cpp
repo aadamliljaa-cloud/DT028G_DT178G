@@ -1,3 +1,11 @@
+// Skrivet av: Adam Lilja
+// Skapat datum: 2026-11-15
+// Senast ändrat: 2026-11-23
+// Kurs: Datateknik GR (A), Introduktion till programmering
+// Handledare: Nayeb Maleki och Mikael Hasselmalm
+// Beskrivning: ett program som läser in heltal från användaren tills en bokstav skrivs in.
+// sedan sorterar och räknar ut medelvärdet
+
 #include <iostream>
 
 int main () {
