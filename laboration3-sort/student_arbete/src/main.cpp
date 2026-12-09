@@ -13,6 +13,9 @@
 #include "merge_sorted.h"
 
 int main() {
+
+// Kontrollerar vilka av de tre filerna som är sorterade.
+
     bool sourceA = is_sorted("data/A");
     bool sourceA1 = is_sorted("data/A1");
     bool sourceB = is_sorted("data/B");
@@ -23,6 +26,7 @@ int main() {
     std::cout << "A1: " << sourceA1 << "\n";
     std::cout << "B: " << sourceB << "\n";
     
+// Väljer två sorterade filer och slår ihop dem till en gemensam fil.
 
     if (sourceA && sourceB) {
         merge_sorted("data/A", "data/B", "data/merged.txt");
@@ -37,7 +41,7 @@ int main() {
         std::cout << "Det finns inte två sorterade filer." << "\n";
         return 1;
     }
-
+// Kontrollerar att den sammanslagna filen är sorterad.
     bool sourceMerged = is_sorted("data/merged.txt");
     std::cout << "Merged: " << sourceMerged << "\n";
     
